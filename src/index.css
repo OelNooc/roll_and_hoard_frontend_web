@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1d2b45;
+  --color-felt: #17634f;
+  --color-meeple: #f2b134;
+  --color-paper: #f6f7f9;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Figtree", system-ui, sans-serif;
+}
